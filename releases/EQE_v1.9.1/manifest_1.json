@@ -1,0 +1,73 @@
+{
+  "version": "EQE_v1.9.1",
+  "files": {
+    "API_SCHEMA.md": {
+      "bytes": 83,
+      "sha256": "ce04676cb3455b2a4aab11573c4689b86528171164263c4f19d63bf3a0d8392f"
+    },
+    "AUDIT_REPORT.md": {
+      "bytes": 18,
+      "sha256": "c27c5adc493a3423cada8848eaa9eedaffa4bb053d10895ed3ff5d8ec6eeffec"
+    },
+    "README.md": {
+      "bytes": 181,
+      "sha256": "95c3456a940d7253aae55326fa4c8b35ae17c426a1d3180080c00603977d21da"
+    },
+    "eqe.py": {
+      "bytes": 5487,
+      "sha256": "15b4082ffa6a8a19fab035e5f2a5ccda1f42f542c528f5d22f305fcd8f6e2677"
+    },
+    "hardening/README.md": {
+      "bytes": 38,
+      "sha256": "161a7ee539e57f659d91eeeaacaf5864e62c1046505af86cbcdb86a7ebb5cfce"
+    },
+    "hardening/eqe.service": {
+      "bytes": 409,
+      "sha256": "547e763fd95c8d6720f4e6f423448255354c254721242b4059a1838d04b5a56a"
+    },
+    "hardening/verify_hardening.sh": {
+      "bytes": 644,
+      "sha256": "89f0ef9fd0ecc0fd2157bf08676ca38451599e51f03de7271225e68e6616ab9e"
+    },
+    "integrated_processor.py": {
+      "bytes": 375,
+      "sha256": "97eeb7ac2f657951cf9754f1c30db72d215e1b0f2441377862667fdfb8e44383"
+    },
+    "limits.py": {
+      "bytes": 3186,
+      "sha256": "d53ec36845d3bb3acfbf47f0d8f5e75e125d31a36dc2d0b2b73f19bad7654a68"
+    },
+    "release_gate.py": {
+      "bytes": 5524,
+      "sha256": "db69df5dfb2a0447e2aefb6906155cd1992e8f60ef65a9abe325e61876d87866"
+    },
+    "requirements.txt": {
+      "bytes": 21,
+      "sha256": "be1a66dc9f792c837ca6c0ce9c2454f1665b27d476994e73611819b01af2bf9d"
+    },
+    "schemas.json": {
+      "bytes": 1201,
+      "sha256": "25f268f09c560e9f7417b20d3bcf20c8e0a8b4bbdda516c0dbf16b66405e13fb"
+    },
+    "service_boundary.py": {
+      "bytes": 811,
+      "sha256": "c3c22578193ab5b6a270988afa6c9186e86ed2513f04fc47e4a454e27d72e609"
+    },
+    "tests/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "tests/test_boundary_limits.py": {
+      "bytes": 2752,
+      "sha256": "0de1d2f09ec59e5cf4f9826ddb2a68b803603a79fb611beaee1552458f73924d"
+    },
+    "tests/test_regression.py": {
+      "bytes": 1632,
+      "sha256": "052ebb062ac818557156e6d1c12548091c8ee0b428fef6c4d77e41df826c0502"
+    },
+    "trust_enforced_processor.py": {
+      "bytes": 467,
+      "sha256": "7376ba8527c7bee955d6a072b4d38d4972af4a97be0cc9a6dac0d4b91e3d6cea"
+    }
+  }
+}

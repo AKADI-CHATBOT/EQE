@@ -1,0 +1,64 @@
+{
+  "evidence": {
+    "required": [
+      "evidence_id",
+      "evidence_type",
+      "record",
+      "integrity_digest",
+      "origin",
+      "capture_context",
+      "provenance",
+      "claim_bindings",
+      "verification_attestations",
+      "limitations"
+    ],
+    "evidence_type_enum": [
+      "TEST_FIXTURE",
+      "OBSERVED",
+      "SOURCE_DERIVED",
+      "MEASURED",
+      "ATTESTED",
+      "COMPUTED"
+    ],
+    "missing_field_rule": "UNKNOWN or UNVERIFIED; never auto-completed"
+  },
+  "attestation": {
+    "required": [
+      "attestation_id",
+      "claim_id",
+      "evidence_ids",
+      "verifier",
+      "verification_method",
+      "result",
+      "timestamp",
+      "scope",
+      "limitations",
+      "signature_status"
+    ]
+  },
+  "dimension_result": {
+    "required": [
+      "status",
+      "evidence_refs",
+      "method",
+      "limitations",
+      "verifier_identity"
+    ],
+    "dimensions": [
+      "INTEGRITY",
+      "AUTHENTICITY",
+      "PROVENANCE",
+      "SEMANTIC_RELEVANCE",
+      "FACTUAL_SUPPORT",
+      "VERIFICATION_INDEPENDENCE"
+    ]
+  },
+  "gate_states": [
+    "RELEASED",
+    "PARTIAL",
+    "UNVERIFIED",
+    "BLOCKED",
+    "FAILED",
+    "TEST_ONLY"
+  ]
+}
